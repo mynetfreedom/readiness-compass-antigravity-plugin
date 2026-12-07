@@ -1,0 +1,21 @@
+{
+  "name": "readiness-compass",
+  "displayName": "Readiness Compass",
+  "version": "1.0.0",
+  "description": "Measure and manage organizational change readiness with three-wave RCS scores, Complexity, Stakeholder, Impact, RAID, and 5 Why registers over Remote MCP.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Readiness Compass (Machplay SIA)",
+    "url": "https://readinesscompass.com"
+  },
+  "homepage": "https://readinesscompass.com/mcp-connector/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mynetfreedom/readiness-compass-antigravity-plugin"
+  },
+  "suggestedPrompts": [
+    "List all active transformation projects in Readiness Compass and rank the top 3 at-risk initiatives",
+    "Draft a 1-page Go / Conditional Go / Hold Steering Committee brief from my project's Wave 1–3 RCS, Change Impacts, and RAID Log",
+    "Extract risks and change impacts (with Expected outcomes) from my workshop notes and log them into Readiness Compass"
+  ]
+}

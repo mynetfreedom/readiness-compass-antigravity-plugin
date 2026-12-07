@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "readiness-compass-mcp": {
+      "url": "https://app.readinesscompass.com/api/mcp"
+    }
+  }
+}
