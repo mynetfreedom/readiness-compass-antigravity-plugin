@@ -1,5 +1,7 @@
 # Readiness Compass — Antigravity Plugin
 
+[![mcptry](https://mcptry.com/badge/com.readinesscompass/mcp)](https://mcptry.com/servers/com.readinesscompass/mcp)
+
 Connect your **Readiness Compass** workspace directly to Google Antigravity via the official **Remote MCP Server** (`https://app.readinesscompass.com/api/mcp`) with OAuth 2.1 (PKCE + Dynamic Client Registration).
 
 ## What's Included
